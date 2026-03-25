@@ -1,36 +1,25 @@
 # shinonome-font
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-The Shinonome font family is a set of high-quality, readable bitmap fonts in 12, 14, 16, and 18 dot sizes, containing fonts for Latin1, JIS X 0201, and JIS X 0208.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
+**Live demo**: https://code4fukui.github.io/shinonome-font/
 
-- 12, 14, 16, and 18 dot fonts for Latin1, JIS X 0201, and JIS X 0208
-- Includes Gothic, Mincho, and Marumoji (rounded) styles
-- Supports bold and italic variants
+## Technology Stack
 
-## Requirements
 
-- GNU awk 3.0.4 or later
-- Perl 5.00503 or later
+## Project Structure
 
-## Usage
+- `tools/` — Build and utility scripts
 
-### Installation
+## Installation & Setup
 
-1. Run `./configure --with-fontdir=/usr/X11R6/lib/X11/fonts/japanese`
-2. Run `make`
-3. Run `make install`
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/shinonome-font/
 
-Optionally, to install the `fonts.alias` file:
+## Contributing
 
-1. Run `make install-alias`
-
-### Customization
-
-1. Run `make src` to generate the source files in each subdirectory.
-2. Modify the `font_src.bit` or `font_src_diff.bit` files as desired.
-3. Run `make renew` and `make distclean` to clean up the source.
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
